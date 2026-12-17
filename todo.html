@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Atur kegiatan dan tugas harian dengan To-Do List NATH.">
+    <title>To-Do List — NATH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="todo-page">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="NATH, kembali ke beranda">NATH<span>.</span></a>
+            <nav aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html#profil">Tentang</a></li>
+                    <li><a href="index.html#proyek">Proyek</a></li>
+                </ul>
+            </nav>
+            <a class="nav-cta" href="index.html">Kembali ke portfolio <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+
+    <main class="todo-main page-shell">
+        <section class="todo-panel" aria-labelledby="todo-title">
+            <div class="todo-panel-heading">
+                <div>
+                    <div class="section-kicker">RUANG PRODUKTIF</div>
+                    <h1 id="todo-title">Daftar tugas saya</h1>
+                </div>
+                <span>Catat satu hal yang ingin kamu selesaikan.</span>
+            </div>
+            <form id="todo-form" class="todo-form">
+                <label class="visually-hidden" for="todo-input">Tugas baru</label>
+                <input id="todo-input" type="text" placeholder="Contoh: belajar HTML..." autocomplete="off" required>
+                <button class="button button-primary" type="submit">Tambah tugas <span aria-hidden="true">+</span></button>
+            </form>
+            <p class="todo-empty" data-empty-state>Belum ada tugas. Tambahkan satu untuk memulai ✳</p>
+            <ul class="todo-list" aria-label="Daftar tugas"></ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-shell footer-inner"><a class="brand" href="index.html">NATH<span>.</span></a><p>Dibuat dengan rasa ingin tahu <span aria-hidden="true">✳</span> © 2026 NATH</p><a href="index.html">Kembali ke portfolio ↑</a></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
